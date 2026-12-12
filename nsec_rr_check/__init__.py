@@ -1,0 +1,1 @@
+"""NSEC RDATA line checker."""

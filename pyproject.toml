@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nsec-rr-check"
+version = "0.1.0"
+description = "Check one saved NSEC line for the next name and the type list."
+requires-python = ">=3.9"
+license = "MIT"
+dependencies = []
+keywords = ["nsec", "dnssec", "dns", "rfc4034", "validator", "cli"]
+
+[project.scripts]
+nsec-rr-check = "nsec_rr_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/nsec-rr-check"
+Repository = "https://github.com/bde-labs/nsec-rr-check"
+Issues = "https://github.com/bde-labs/nsec-rr-check/issues"
+
+[tool.setuptools]
+packages = ["nsec_rr_check"]
